@@ -1,39 +1,35 @@
-# Hallo, ich bin Tayyar Eren
+# Tayyar Eren
 
-**Fachinformatiker für Systemintegration · IT-Support bei wiko**  
+**Fachinformatiker für Systemintegration (IHK) · IT-Support 1st/2nd Level**  
 Freiburg im Breisgau, Deutschland
 
-Ich bin Fachinformatiker für Systemintegration und arbeite im IT-Support bei wiko in Freiburg. Meine Schwerpunkte sind Windows Server, Microsoft SQL Server, IIS und PowerShell sowie die strukturierte Analyse von Anwendungs- und Verbindungsproblemen.
+[Portfolio](https://tayyareren.github.io/portfolio/) · [Lebenslauf](https://tayyareren.github.io/portfolio/lebenslauf.html) · [LinkedIn](https://www.linkedin.com/in/tayyar-eren-a1824a100) · [E-Mail](mailto:tayyareren@live.de)
 
-Ich verbinde praktische IT-Arbeit mit einem betriebswirtschaftlichen Hintergrund und Erfahrung in Kundenservice und Unternehmensführung. Mich interessiert, wie Systeme zusammenarbeiten – und wie sich Fehler systematisch eingrenzen und verständlich erklären lassen.
+Ich arbeite im Software-Support der wiko Software GmbH in Freiburg. Ich betreue Kunden bei Fragen und Störungen, prüfe ihre Umgebung mit Windows Server, IIS und SQL Server und dokumentiere Lösungen nachvollziehbar.
 
-## Meine Schwerpunkte
+Vor der IT habe ich acht Jahre einen eigenen Gastronomiebetrieb geführt und in Logistik und Handel gearbeitet. Dazu kommt ein Bachelor in Betriebswirtschaftslehre. Diese Erfahrung hilft mir, Probleme aus Sicht der Kunden zu verstehen.
+
+## Schwerpunkte
 
 | Bereich | Themen |
 | --- | --- |
-| Support & Fehleranalyse | Probleme nachvollziehen, Ursachen eingrenzen, Lösungen dokumentieren |
-| Windows-Infrastruktur | Windows Server, Active Directory, Hyper-V und Netzwerke |
-| Datenbanken & Webanwendungen | Microsoft SQL Server, SSMS, IIS, Verbindungen und Backups |
-| Scripting | PowerShell für wiederholbare Abläufe, Prüfungen und Protokollierung |
+| Software-Support | Störungen analysieren, Ursachen eingrenzen, Lösungen in Jira und Confluence dokumentieren |
+| Windows-Infrastruktur | Windows Server 2022, Active Directory, Gruppenrichtlinien, IIS, Hyper-V |
+| Datenbanken | Microsoft SQL Server, T-SQL, SSMS, Wartung und Backups |
+| Automatisierung | PowerShell für Installationen, Prüfungen und Protokollierung |
 
-## Projekte entdecken
+## Ausgewählte Projekte
 
 | Projekt | Inhalt |
 | --- | --- |
-| [AP2 Trainer](https://github.com/TayyarEren/ap2treiner) | Lernanwendung mit Quiz, Karteikarten, Subnetting und Lernfortschritt |
-| [Portfolio](https://github.com/TayyarEren/portfolio) | Persönliche Website mit beruflichem Hintergrund und technischen Themen |
-| [Active Directory](https://github.com/TayyarEren/aktiveDirectory) | Bereich für künftige Laborübungen; aktuell noch ohne Skripte |
+| [AP2 Trainer](https://github.com/TayyarEren/ap2-trainer) | Lern-App zur IHK-Prüfung: 215 Fragen, Karteikarten, Subnetting, Prüfungssimulation |
+| [Portfolio](https://github.com/TayyarEren/portfolio) | Persönliche Website mit Werdegang, Projekten und Online-Lebenslauf |
+| IHK-Abschlussprojekt | Automatisierte Installation einer Webanwendung mit PowerShell (IIS, SQL Server, Windows-Dienste) – Firmenprojekt, Code nicht öffentlich |
 
-[Alle öffentlichen Projekte und Varianten im Überblick](PROJEKTE.md)
+## Arbeitsweise
 
-## Mein Ansatz
-
-Fehler verstehen, bevor ich Änderungen vornehme. Schritte nachvollziehbar dokumentieren. Wissen so aufbereiten, dass es im Alltag hilft.
-
-## Kontakt
-
-[LinkedIn](https://www.linkedin.com/in/tayyar-eren-a1824a100) · [E-Mail](mailto:tayyareren@live.de)
+Fehler verstehen, bevor ich etwas ändere. Schritte nachvollziehbar dokumentieren. Wissen so aufbereiten, dass es dem Team im Alltag hilft.
 
 ---
 
-*I am an IT specialist in systems integration and work in IT support at wiko in Freiburg, Germany. My focus is Windows Server, Microsoft SQL Server, IIS and PowerShell, alongside systematic troubleshooting of application and connectivity issues.*
+*IT specialist for systems integration (IHK) working in 1st and 2nd level software support at wiko Software GmbH in Freiburg, Germany. Focus: Windows Server, Microsoft SQL Server, IIS and PowerShell.*
